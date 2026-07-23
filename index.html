@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KINETIC TECH | Premium Audio & Smart Innovations</title>
+    <!-- Google Fonts: Space Grotesk & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Announcement -->
+    <div class="top-bar">
+        <span>⚡ NEXT-GEN HI-RES AUDIO ARCHITECTURE • 2-YEAR GLOBAL REPLACEMENT WARRANTY</span>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">KINETIC <span>TECH</span></a>
+            
+            <nav class="nav-links">
+                <a href="#products" class="nav-link active" data-cat="all">ALL PRODUCTS</a>
+                <a href="#products" class="nav-link" data-cat="audio">HEADPHONES</a>
+                <a href="#products" class="nav-link" data-cat="wearables">SMARTWATCHES</a>
+                <a href="#products" class="nav-link" data-cat="speakers">SPEAKERS</a>
+                <a href="#products" class="nav-link" data-cat="chargers">CHARGING DOCKS</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="search-bar-inline">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                    <input type="text" id="searchInput" placeholder="Search Studio ANC, Smartwatch...">
+                </div>
+                
+                <button class="icon-btn" id="openOrdersBtn" title="My Orders">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                    <span class="badge" id="ordersBadge">0</span>
+                </button>
+
+                <button class="icon-btn tech-cart-btn" id="openCartBtn" title="Shopping Bag">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                    <span class="badge" id="cartBadge">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section (Apple Style) -->
+    <section class="hero">
+        <div class="hero-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=1600&q=80" alt="Apple B&O Style Tech">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <span class="tech-tag">KINETIC AUDIO ARCHITECTURE 2026</span>
+            <h1 class="hero-title">PURE SOUND. ZERO COMPROMISE.</h1>
+            <p class="hero-desc">Crafted from aerospace-grade aluminum and planar magnetic acoustic drivers for breathtaking studio-fidelity clarity.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-cyan">EXPLORE INNOVATIONS</a>
+                <a href="#specs" class="btn btn-outline-cyan">AUDIO ENGINEERING</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Specs Bar -->
+    <section class="tech-bar" id="specs">
+        <div class="container tech-grid">
+            <div class="t-item">
+                <span class="t-number">24-BIT</span>
+                <h4>LOSSLESS AUDIO PROTOCOL</h4>
+                <p>Ultra-low latency wireless transmission with 990kbps bandwidth</p>
+            </div>
+            <div class="t-item">
+                <span class="t-number">ANC 5.0</span>
+                <h4>HYBRID NOISE CANCELLATION</h4>
+                <p>Dual-beamforming acoustic sensors for 45dB active ambient isolation</p>
+            </div>
+            <div class="t-item">
+                <span class="t-number">48 HOURS</span>
+                <h4>EXTENDED PLAYTIME</h4>
+                <p>Rapid magnetic charging delivering 6 hours of listening in just 10 minutes</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section container" id="products">
+        <div class="section-header">
+            <div>
+                <span class="cyan-subtitle">FLAGSHIP LINEUP</span>
+                <h2 class="section-title">PREMIUM HARDWARE & ELECTRONICS</h2>
+            </div>
+
+            <div class="filter-pills" id="filterPills">
+                <button class="pill active" data-filter="all">ALL HARDWARE</button>
+                <button class="pill" data-filter="audio">HEADPHONES</button>
+                <button class="pill" data-filter="wearables">SMARTWATCHES</button>
+                <button class="pill" data-filter="speakers">SPEAKERS</button>
+                <button class="pill" data-filter="chargers">CHARGING DOCKS</button>
+            </div>
+        </div>
+
+        <div class="products-toolbar">
+            <span id="resultsCount">Showing 8 Tech Innovations</span>
+            <div class="sort-wrapper">
+                <label>SORT BY:</label>
+                <select id="sortSelect">
+                    <option value="featured">Featured Hardware</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="rating">Highest Rated</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+            <!-- Dynamic Injection -->
+        </div>
+    </section>
+
+    <!-- Shopping Drawer -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-overlay" id="closeCartOverlay"></div>
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>YOUR SHOPPING BAG (<span id="cartDrawerCount">0</span>)</h3>
+                <button class="close-btn" id="closeCartBtn">&times;</button>
+            </div>
+            <div class="cart-body" id="cartItemsContainer"></div>
+            <div class="cart-footer">
+                <div class="promo-box">
+                    <input type="text" id="couponInput" placeholder="Promo code (e.g. KINETIC10)">
+                    <button id="applyCouponBtn">APPLY</button>
+                </div>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotalPrice">$0.00</span>
+                </div>
+                <div class="summary-row" id="discountRow" style="display:none;">
+                    <span>Tech Discount</span>
+                    <span class="discount-text" id="discountAmount">-$0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Express Insured Shipping</span>
+                    <span class="free-text">COMPLIMENTARY ⚡</span>
+                </div>
+                <div class="summary-row total-row">
+                    <span>Total</span>
+                    <span id="totalPrice">$0.00</span>
+                </div>
+                <button class="btn btn-cyan btn-block" id="proceedCheckoutBtn">PROCEED TO SECURE CHECKOUT</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-overlay" id="closeModalOverlay"></div>
+        <div class="modal-card">
+            <button class="close-btn modal-close" id="closeModalBtn">&times;</button>
+            <div class="modal-grid" id="modalProductContent"></div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal" id="checkoutModal">
+        <div class="modal-overlay" id="closeCheckoutOverlay"></div>
+        <div class="modal-card checkout-card">
+            <button class="close-btn modal-close" id="closeCheckoutBtn">&times;</button>
+            <h2 class="cyan-heading">INSURED EXPRESS DISPATCH</h2>
+            <p style="color:#8a94a6; font-size:0.9rem; margin-bottom:20px;">Your hardware will be shipped in a tamper-evident sealed shockproof box.</p>
+            
+            <form id="checkoutForm" class="checkout-form">
+                <div class="form-group">
+                    <label>Full Name *</label>
+                    <input type="text" id="custName" placeholder="e.g. Marcus Vance" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Email Address *</label>
+                        <input type="email" id="custEmail" placeholder="marcus@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number *</label>
+                        <input type="tel" id="custPhone" placeholder="+1 (555) 432-1098" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Delivery Address *</label>
+                    <input type="text" id="custAddress" placeholder="Street Address, Suite, City, Zip" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Payment Method *</label>
+                    <div class="payment-options">
+                        <label class="pay-option">
+                            <input type="radio" name="payment" value="card" checked>
+                            <span>Credit Card (Visa / MasterCard / Amex)</span>
+                        </label>
+                        <label class="pay-option">
+                            <input type="radio" name="payment" value="applepay">
+                            <span>Apple Pay / Google Pay</span>
+                        </label>
+                        <label class="pay-option">
+                            <input type="radio" name="payment" value="cod">
+                            <span>Cash On Delivery</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="order-final-summary">
+                    <p>Total Hardware Cost: <strong id="checkoutTotal">$0.00</strong></p>
+                </div>
+
+                <button type="submit" class="btn btn-cyan btn-block">CONFIRM & SHIP HARDWARE ⚡</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-card success-card">
+            <div class="cyan-check">⚡</div>
+            <h2 class="cyan-heading">HARDWARE ORDER DISPATCHED</h2>
+            <p>Thank you for choosing <strong>KINETIC TECH</strong>. Your hardware is undergoing final diagnostic testing before courier pickup.</p>
+            <div class="order-info-box">
+                <p>Tracking Reference: <strong id="successOrderId">#KINETIC-90214</strong></p>
+                <p>Estimated Delivery: <strong>1-2 Business Days</strong></p>
+            </div>
+            <button class="btn btn-cyan" id="finishOrderBtn">RETURN TO HARDWARE</button>
+        </div>
+    </div>
+
+    <!-- Orders History Modal -->
+    <div class="modal" id="ordersModal">
+        <div class="modal-overlay" id="closeOrdersOverlay"></div>
+        <div class="modal-card orders-card">
+            <button class="close-btn modal-close" id="closeOrdersBtn">&times;</button>
+            <h2 class="cyan-heading">PAST HARDWARE ORDERS</h2>
+            <div id="ordersListContainer" class="orders-list"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo text-white">KINETIC <span>TECH</span></a>
+                <p class="footer-desc">Next-generation hardware lab crafting aerospace aluminum wireless audio, titanium smartwatches, and magnetic charging ecosystems.</p>
+            </div>
+            <div class="footer-col">
+                <h4>HARDWARE</h4>
+                <ul>
+                    <li><a href="#products">Studio Headphones</a></li>
+                    <li><a href="#products">Titanium Smartwatches</a></li>
+                    <li><a href="#products">Spatial Speakers</a></li>
+                    <li><a href="#products">MagSafe Fast Docks</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>SUPPORT</h4>
+                <ul>
+                    <li><a href="#">Warranty Registration</a></li>
+                    <li><a href="#">Firmware Updates</a></li>
+                    <li><a href="#" id="footerCartLink">Shopping Bag</a></li>
+                    <li><a href="#" id="footerOrdersLink">Order History</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>KINETIC INSIDER</h4>
+                <p>Subscribe to test upcoming hardware prototypes before commercial release.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email">
+                    <button class="btn btn-cyan">JOIN</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 KINETIC TECH Innovations Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
